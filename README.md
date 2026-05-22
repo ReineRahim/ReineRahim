@@ -1,7 +1,7 @@
 Hi <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="30"> My name is Reine Rahim
 ====================================================================================================================================
 
-Computer Science Graduate · Software & Simulation Developer
+Computer Science Graduate · Software Developer
 ------------------------
 
 CS graduate from the University of Balamand with hands-on experience in full-stack development, Unity 3D simulation engineering, mobile development, and applied machine learning.
