@@ -6,7 +6,7 @@ Computer Science Graduate · Software Developer
 
 CS graduate from the University of Balamand with hands-on experience in full-stack development, Unity 3D simulation engineering, mobile development, and applied machine learning.
 
-Built VitaCore — a complete Unity/Electron/Node.js/MySQL desktop EMS training simulation — as my senior capstone project. Also worked on an ML pipeline for breast cancer classification achieving 97.4% accuracy with tuned L2 Logistic Regression.
+Built VitaCore: a complete Unity/Electron/Node.js/MySQL desktop EMS training simulation — as my senior capstone project. Also worked on an ML pipeline for breast cancer classification achieving 97.4% accuracy with tuned L2 Logistic Regression.
 
 Active Lebanese Red Cross volunteer attending real emergency response operations, which directly informed the clinical design of VitaCore.
 
